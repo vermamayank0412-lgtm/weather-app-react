@@ -14,6 +14,8 @@ A modern weather app built using React.js that allows users to search live weath
 - Axios
 - OpenWeather API
 - CSS
+- Vanilla JS 
+- Weather API integration
 
 ## How to Run
 ```bash
